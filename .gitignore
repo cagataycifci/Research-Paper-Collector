@@ -19,3 +19,9 @@ ROADMAP.md
 
 # Local tooling scratch directory (not part of the project)
 .gstack/
+
+# Build artifacts
+dist/
+*.egg-info/
+build/
+
