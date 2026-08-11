@@ -1,9 +1,10 @@
 # Academic Research Skills for Claude Code
 
-[![Version](https://img.shields.io/badge/version-v3.15.0-blue)](https://github.com/Imbad0202/academic-research-skills/releases/tag/v3.15.0)
+[![Version](https://img.shields.io/badge/version-v3.15.0-blue)](https://github.com/cagataycifci/academic-research-skills/releases/tag/v3.15.0)
 [![DOI](https://img.shields.io/badge/DOI-10.5281%2Fzenodo.20696614-blue)](https://doi.org/10.5281/zenodo.20696614)
 [![License: CC BY-NC 4.0](https://img.shields.io/badge/license-CC%20BY--NC%204.0-lightgrey)](https://creativecommons.org/licenses/by-nc/4.0/)
-[![Sponsor](https://img.shields.io/badge/sponsor-Buy%20Me%20a%20Coffee-orange?logo=buy-me-a-coffee)](https://buymeacoffee.com/crucify020v)
+[![Sponsor](https://img.shields.io/badge/sponsor-Buy%20Me%20a%20Coffee-orange?logo=buy-me-a-coffee)](https://buymeacoffee.com/cagataycifci)
+[![PyPI version](https://badge.fury.io/py/academic-research-skills.svg)](https://badge.fury.io/py/academic-research-skills)
 
 [简体中文版](README.zh-CN.md) | [繁體中文版](README.zh-TW.md) | [日本語版](README.ja-JP.md) | [한국어](README.ko-KR.md)
 
@@ -12,7 +13,8 @@ A comprehensive suite of Claude Code skills for academic research, covering the 
 **Install in 30 seconds** (Claude Code CLI / VS Code / JetBrains, v3.7.0+):
 
 ```text
-/plugin marketplace add Imbad0202/academic-research-skills
+pip install academic-research-skills
+/plugin marketplace add cagataycifci/academic-research-skills
 /plugin install academic-research-skills
 ```
 
